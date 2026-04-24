@@ -1,0 +1,80 @@
+{
+  "coordinateSystem": "origin=(0,0) top-left; +x right; +y down",
+  "phase": "won",
+  "paused": false,
+  "seed": 20260424,
+  "twist": "Diverse dungeon rules",
+  "turn": 46,
+  "remainingMs": 83916.6666666649,
+  "score": 423,
+  "player": {
+    "x": 9,
+    "y": 14,
+    "hp": 5,
+    "maxHp": 5
+  },
+  "currentRoom": "Sanctuary",
+  "currentRule": "The fountain heals once; the stairs unlock after three sigils.",
+  "trapActive": false,
+  "exit": {
+    "x": 9,
+    "y": 14,
+    "unlocked": true
+  },
+  "fountain": {
+    "x": 7,
+    "y": 14,
+    "used": false
+  },
+  "sigils": [
+    {
+      "id": "vault",
+      "label": "Vault Sigil",
+      "x": 2,
+      "y": 8,
+      "collected": true
+    },
+    {
+      "id": "trap",
+      "label": "Trap Sigil",
+      "x": 8,
+      "y": 2,
+      "collected": true
+    },
+    {
+      "id": "mirror",
+      "label": "Mirror Sigil",
+      "x": 14,
+      "y": 8,
+      "collected": true
+    }
+  ],
+  "treasures": [
+    {
+      "id": "vault-gold-2",
+      "x": 3,
+      "y": 7,
+      "value": 30
+    }
+  ],
+  "enemies": [
+    {
+      "id": "echo-1",
+      "kind": "echo sentry",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "id": "echo-2",
+      "kind": "echo sentry",
+      "x": 12,
+      "y": 9
+    }
+  ],
+  "objectivesRemaining": [],
+  "messages": [
+    "You escape the dungeon with +258 finish score.",
+    "The echoes slide west with your step.",
+    "The echoes slide west with your step."
+  ]
+}
