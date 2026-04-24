@@ -1,0 +1,55 @@
+{
+  "schema": "web_game_playwright_client/v1",
+  "scenario": "rogue-diverse-dungeon-rules-proof-route",
+  "steps": [
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
+
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["space"], "frames": 8 },
+
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+    { "buttons": ["right"], "frames": 8 },
+
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["left"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 }
+  ],
+  "deterministic_checks": [
+    "route collects all three sigils and reaches the southern stairs",
+    "window.render_game_to_text() returns JSON with player, score, remainingMs, and exit state"
+  ]
+}
