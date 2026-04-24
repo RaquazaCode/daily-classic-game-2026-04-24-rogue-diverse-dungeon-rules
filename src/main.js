@@ -307,7 +307,7 @@ function drawSidebar() {
   ctx.fillText('Recent events', sidebarX + 20, y);
   ctx.font = '14px "Avenir Next", "Trebuchet MS", sans-serif';
   y += 20;
-  for (const message of state.messages) {
+  for (const message of state.messages.slice(0, 3)) {
     y = wrapText(message, sidebarX + 20, y, sidebarWidth - 40, 18, '#ccb69c') + 12;
   }
 }
@@ -324,6 +324,7 @@ function drawOverlay(title, lines, accent) {
   ctx.textAlign = 'center';
   ctx.fillText(title, CANVAS_WIDTH / 2, 190);
 
+  ctx.textAlign = 'left';
   ctx.font = '17px "Avenir Next", "Trebuchet MS", sans-serif';
   let y = 242;
   for (const line of lines) {
@@ -331,7 +332,7 @@ function drawOverlay(title, lines, accent) {
     y = wrapText(line, 160, y, CANVAS_WIDTH - 320, 26, '#ead8bc') + 18;
   }
 
-  ctx.textAlign = 'start';
+  ctx.textAlign = 'left';
 }
 
 function render() {
@@ -446,6 +447,10 @@ window.addEventListener('keyup', (event) => {
   if (!action) return;
   event.preventDefault();
   held[action] = false;
+  if (activeAction === action) {
+    activeAction = null;
+    heldMs = 0;
+  }
 });
 
 canvas.addEventListener('click', () => {

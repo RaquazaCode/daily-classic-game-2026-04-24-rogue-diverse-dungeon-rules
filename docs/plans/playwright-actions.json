@@ -8,8 +8,11 @@
     { "buttons": ["left"], "frames": 8 },
     { "buttons": ["left"], "frames": 8 },
     { "buttons": ["left"], "frames": 8 },
+
     { "buttons": ["up"], "frames": 8 },
     { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
+    { "buttons": ["down"], "frames": 8 },
 
     { "buttons": ["right"], "frames": 8 },
     { "buttons": ["right"], "frames": 8 },
@@ -17,6 +20,9 @@
     { "buttons": ["right"], "frames": 8 },
     { "buttons": ["right"], "frames": 8 },
     { "buttons": ["right"], "frames": 8 },
+
+    { "buttons": ["up"], "frames": 8 },
+    { "buttons": ["up"], "frames": 8 },
     { "buttons": ["up"], "frames": 8 },
     { "buttons": ["up"], "frames": 8 },
     { "buttons": ["up"], "frames": 8 },
@@ -29,6 +35,7 @@
     { "buttons": ["down"], "frames": 8 },
     { "buttons": ["down"], "frames": 8 },
     { "buttons": ["down"], "frames": 8 },
+
     { "buttons": ["right"], "frames": 8 },
     { "buttons": ["right"], "frames": 8 },
     { "buttons": ["right"], "frames": 8 },
@@ -41,6 +48,7 @@
     { "buttons": ["left"], "frames": 8 },
     { "buttons": ["left"], "frames": 8 },
     { "buttons": ["left"], "frames": 8 },
+
     { "buttons": ["down"], "frames": 8 },
     { "buttons": ["down"], "frames": 8 },
     { "buttons": ["down"], "frames": 8 },

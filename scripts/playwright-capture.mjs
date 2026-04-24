@@ -13,17 +13,17 @@ const clipRanges = [
   {
     name: 'clip-01-vault-heist',
     start: 0,
-    end: 7
+    end: 9
   },
   {
     name: 'clip-02-spike-timing',
-    start: 8,
-    end: 18
+    start: 10,
+    end: 22
   },
   {
     name: 'clip-03-echo-exit',
-    start: 19,
-    end: 42
+    start: 23,
+    end: 45
   }
 ];
 
